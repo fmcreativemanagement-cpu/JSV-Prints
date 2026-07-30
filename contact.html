@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | JSV Prints Philippines</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#82cfff",
+                    "tertiary": "#666000",
+                    "inverse-primary": "#82cfff",
+                    "primary": "#00658d",
+                    "surface-tint": "#00658d",
+                    "on-primary-fixed": "#001e2d",
+                    "on-secondary-fixed-variant": "#8d0051",
+                    "outline": "#6e7881",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#e00085",
+                    "background": "#f9f9fc",
+                    "surface-variant": "#e2e2e5",
+                    "on-surface-variant": "#3e4850",
+                    "surface-container-highest": "#e2e2e5",
+                    "outline-variant": "#bdc8d1",
+                    "primary-container": "#00aeef",
+                    "inverse-on-surface": "#f0f0f3",
+                    "secondary-fixed": "#ffd9e4",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#3e0021",
+                    "on-secondary-container": "#fffbff",
+                    "on-primary-fixed-variant": "#004c6b",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#d5ca00",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#b30069",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#003e58",
+                    "tertiary-container": "#afa600",
+                    "surface-container-low": "#f3f3f6",
+                    "tertiary-fixed": "#f3e700",
+                    "on-background": "#1a1c1e",
+                    "surface-bright": "#f9f9fc",
+                    "primary-fixed": "#c6e7ff",
+                    "surface-container": "#eeeef0",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2f3133",
+                    "on-tertiary-fixed": "#1e1c00",
+                    "surface-dim": "#dadadc",
+                    "surface": "#f9f9fc",
+                    "surface-container-high": "#e8e8ea",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#ffb0cc",
+                    "on-tertiary-fixed-variant": "#4d4800",
+                    "on-tertiary-container": "#3e3a00",
+                    "on-surface": "#1a1c1e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "40px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Sora"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "headline-md": ["Sora"],
+                    "headline-xl": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Sora', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(226, 232, 240, 1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-on-background shadow-sm z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">JSV Prints</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="catalog.html">Catalog</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors duration-200">
+                    Get a Quote
+                </button>
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 overflow-hidden">
+<div class="absolute inset-0 z-0">
+
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop text-center">
+<span class="inline-block font-label-md text-label-md text-secondary bg-secondary-fixed/30 px-4 py-1 rounded-full mb-6">RELIABLE &amp; CREATIVE</span>
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-6">Let's Bring Your Vision to Life</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Whether it's a single custom piece or a thousand unit bulk order, our experts in the Philippines are ready to help you print perfection.
+                </p>
+</div>
+</section>
+<!-- Main Contact Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop -mt-20 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter relative z-20">
+<!-- Contact Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-base md:p-10 rounded-xl shadow-md border border-outline-variant/30">
+<h2 class="font-headline-lg text-headline-lg mb-8 text-primary">Send us a Message</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Full Name</label>
+<input class="w-full border-outline-variant border rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Juan Dela Cruz" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Email Address</label>
+<input class="w-full border-outline-variant border rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="juan@example.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Subject</label>
+<select class="w-full border-outline-variant border rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all bg-white">
+<option>General Inquiry</option>
+<option>Custom Printing Quote</option>
+<option>Order Status Update</option>
+<option>Feedback</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-2">Message</label>
+<textarea class="w-full border-outline-variant border rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="How can we help you today?" rows="5"></textarea>
+</div>
+<button class="w-full md:w-auto bg-primary text-on-primary font-label-md px-10 py-4 rounded-lg hover:shadow-lg transform transition-all active:scale-95" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+<!-- Contact Info Sidebar -->
+<div class="lg:col-span-5 space-y-gutter">
+<!-- Address Card -->
+<div class="bg-surface-container-high p-8 rounded-xl border border-outline-variant/30">
+<div class="flex items-start gap-4 mb-6">
+<div class="bg-primary-container p-3 rounded-lg text-on-primary-container">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background">Headquarters</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                                123 Precision Way, Printing District,<br/>
+                                Quezon City, 1100 Metro Manila,<br/>
+                                Philippines
+                            </p>
+</div>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-body-md text-body-md">+63 2 8123 4567</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">smartphone</span>
+<span class="font-body-md text-body-md">+63 917 555 0123</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="font-body-md text-body-md">hello@jsvprints.ph</span>
+</div>
+</div>
+</div>
+<!-- Map Widget -->
+<div class="h-[300px] rounded-xl overflow-hidden shadow-inner border border-outline-variant/30 relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="A stylized, high-contrast overhead map view of a modern urban business district in Metro Manila, Philippines. The map uses a sophisticated professional palette of slate blues, muted grays, and highlights in vibrant cyan to match a high-end corporate UI. The lighting is clean and daylight-inspired, emphasizing the clean grid of the streets." data-location="Quezon City, Philippines" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSqEuD1e-Ir_kIqIrxTvdJr3xBIQ3qnjiSwPcRI3Cqr_uLxswfgzpj1FHCeQMvTK9wQEDZ0r2rwjcGN7b55Tl2I7rqrQrz_Ri5-n2Y7GJfC0PKeFHidm5q10kAzeUFWaKQvp48H4iPZgVLvW5xTd2mA1YWdL0Le49BYHPZRDr8mn1Tdkg2G7UZSc6ADiKw_0Fx8PEhBresSna22i8zNQRMMb0Bs2_7lOHCzPt-bVEvpeaP4n4Y9ayI4g')"></div>
+<div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur-md px-4 py-2 rounded-lg text-primary font-label-md flex items-center gap-2 border border-primary/20">
+<span class="material-symbols-outlined text-sm">directions</span> Get Directions
+                    </div>
+</div>
+</div>
+</section>
+<!-- Bulk Order Bento Grid -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Bulk Order Inquiries</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Scalable solutions for businesses, events, and corporate branding.</p>
+</div>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md hover:bg-on-secondary-fixed-variant transition-all">Start Corporate Request</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:border-secondary transition-colors group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">sell</span>
+<h4 class="font-headline-md text-headline-md mb-2">Tiered Pricing</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Unlock significant discounts on orders over 500 units. Premium quality, competitive rates.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:border-secondary transition-colors group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">verified</span>
+<h4 class="font-headline-md text-headline-md mb-2">Dedicated Manager</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Direct access to a production specialist who oversees your project from design to delivery.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:border-secondary transition-colors group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">local_shipping</span>
+<h4 class="font-headline-md text-headline-md mb-2">Priority Shipping</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Expedited nationwide logistics for time-sensitive corporate events and seasonal campaigns.</p>
+</div>
+</div>
+<!-- Bento Style Details -->
+<div class="mt-gutter grid grid-cols-1 md:grid-cols-12 gap-gutter h-auto md:h-[400px]">
+<div class="md:col-span-8 rounded-xl overflow-hidden relative group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A professional, close-up photo of high-quality corporate branding materials including business cards, printed brochures, and custom-labeled packaging stacked neatly in a modern studio. The scene is lit with bright, soft studio lights creating a clean commercial aesthetic with a shallow depth of field. The colors are crisp and vibrant, showcasing professional print precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKXoU4Ao_AgZf5pnJmft4H4PvIMdnEy3gD6ZWgtsw1CVRV_Wlpta4FAaSd3C_DLVEm4tpDPVpkwlo9jgKvkg1rtwYFdUpLDzNSUjar4Tu71NP_SNSbh7DlIRXhj8JDQubKvpUdtXX2mdxx5xok1pPKYcIDe7HasjR1HPNW5lnwQ179xanooXOvoetxXKKfl_4ak_ecxepPaYu5evxzRoNshW1Tf8NjtSw3a3TQdX_5w4ew68ZHGMKsEg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-10">
+<h3 class="text-white font-headline-lg text-headline-lg">Premium Corporate Gifting</h3>
+<p class="text-white/80 font-body-md text-body-md max-w-md">Impress your clients with personalized high-end merchandise and branded essentials.</p>
+</div>
+</div>
+<div class="md:col-span-4 bg-tertiary-container/10 border-2 border-tertiary-container/30 rounded-xl p-10 flex flex-col justify-center items-center text-center">
+<div class="w-20 h-20 bg-tertiary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-tertiary-container text-4xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-tertiary-container">Eco-Bulk Options</h3>
+<p class="font-body-md text-body-md text-on-tertiary-container/80 mt-4">Ask about our sustainable paper stocks and soy-based inks for your bulk orders.</p>
+<a class="mt-8 text-tertiary font-label-md flex items-center gap-2 hover:underline" href="#">Download Catalog <span class="material-symbols-outlined text-sm">download</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Social CTA -->
+<section class="py-20 bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-10">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg">Stay in the Print Loop</h2>
+<p class="font-body-md text-body-md text-primary-fixed mt-2">Get inspiration, new product alerts, and exclusive bulk-order discounts delivered to your inbox.</p>
+</div>
+<div class="flex w-full md:w-auto gap-2">
+<input class="flex-grow md:w-80 px-4 py-3 rounded-lg text-on-background outline-none" placeholder="Enter your email" type="email"/>
+<button class="bg-on-primary text-primary px-6 py-3 rounded-lg font-label-md hover:bg-primary-fixed transition-colors">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-highest dark:bg-inverse-surface">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface font-bold mb-6">JSV Prints</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">
+                    Your premium printing partner in the Philippines since 2012. Specializing in high-end business and creative prints.
+                </p>
+<div class="flex gap-4 mt-6">
+<a class="text-primary hover:text-secondary" href="#"><span class="material-symbols-outlined">qr_code_2</span></a>
+<a class="text-primary hover:text-secondary" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-primary hover:text-secondary" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider mb-6">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">Bulk Orders</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider mb-6">Office Hours</h4>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">
+<li class="flex justify-between"><span>Mon - Fri</span> <span>9:00 AM - 6:00 PM</span></li>
+<li class="flex justify-between"><span>Saturday</span> <span>10:00 AM - 4:00 PM</span></li>
+<li class="flex justify-between text-error"><span>Sunday</span> <span>Closed</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider mb-6">Location</h4>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">
+                    Quezon City, Metro Manila<br/>
+                    Philippines 1100
+                </p>
+<div class="mt-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<span class="font-label-sm text-label-sm">Registered Business</span>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-8 px-margin-desktop text-center">
+<p class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant opacity-80 hover:opacity-100 transition-opacity">
+                © 2024 JSV Prints Philippines. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interaction for form inputs
+        const inputs = document.querySelectorAll('input, textarea, select');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('label').style.color = '#00658d';
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.querySelector('label').style.color = '';
+            });
+        });
+
+        // Simple form submission handler
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sending...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = 'Message Sent!';
+                btn.style.backgroundColor = '#afa600'; // Success green-ish
+                e.target.reset();
+                
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.style.backgroundColor = '';
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>

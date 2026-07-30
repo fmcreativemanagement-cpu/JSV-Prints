@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Catalog | JSV Prints Philippines</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #bdc8d1;
+            border-radius: 10px;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#82cfff",
+                        "tertiary": "#666000",
+                        "inverse-primary": "#82cfff",
+                        "primary": "#00658d",
+                        "surface-tint": "#00658d",
+                        "on-primary-fixed": "#001e2d",
+                        "on-secondary-fixed-variant": "#8d0051",
+                        "outline": "#6e7881",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#e00085",
+                        "background": "#f9f9fc",
+                        "surface-variant": "#e2e2e5",
+                        "on-surface-variant": "#3e4850",
+                        "surface-container-highest": "#e2e2e5",
+                        "outline-variant": "#bdc8d1",
+                        "primary-container": "#00aeef",
+                        "inverse-on-surface": "#f0f0f3",
+                        "secondary-fixed": "#ffd9e4",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#3e0021",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#004c6b",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#d5ca00",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#b30069",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#003e58",
+                        "tertiary-container": "#afa600",
+                        "surface-container-low": "#f3f3f6",
+                        "tertiary-fixed": "#f3e700",
+                        "on-background": "#1a1c1e",
+                        "surface-bright": "#f9f9fc",
+                        "primary-fixed": "#c6e7ff",
+                        "surface-container": "#eeeef0",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2f3133",
+                        "on-tertiary-fixed": "#1e1c00",
+                        "surface-dim": "#dadadc",
+                        "surface": "#f9f9fc",
+                        "surface-container-high": "#e8e8ea",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#ffb0cc",
+                        "on-tertiary-fixed-variant": "#4d4800",
+                        "on-tertiary-container": "#3e3a00",
+                        "on-surface": "#1a1c1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Sora"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-md": ["Sora"],
+                        "headline-xl": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="w-full top-0 sticky bg-surface dark:bg-on-background shadow-sm z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">JSV Prints</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="services.html">Services</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 duration-200 ease-in-out" href="catalog.html">Catalog</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary w-64 text-label-md" placeholder="Search products..." type="text"/>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-label-md hover:opacity-90 transition-opacity">Get a Quote</button>
+</div>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Hero Header -->
+<header class="mb-16">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-4">Product Catalog</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Premium customizable promotional items crafted with professional precision. Elevate your brand with our curated selection of high-quality merchandise.</p>
+</header>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Filters Sidebar -->
+<aside class="lg:w-64 flex-shrink-0">
+<div class="sticky top-28 space-y-8">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-4 tracking-widest">Categories</h3>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 group cursor-pointer">
+<input checked="" class="w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">All Products</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Drinkware</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Stationery</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Apparel &amp; Bags</span>
+</label>
+<label class="flex items-center gap-3 group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Calendars</span>
+</label>
+</div>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-4 tracking-widest">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" type="range"/>
+<div class="flex justify-between text-label-sm text-outline">
+<span>₱100</span>
+<span>₱5,000+</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-4 tracking-widest">Quick Filters</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-label-sm font-semibold">Bulk Discount</span>
+<span class="bg-tertiary-container/20 text-tertiary px-3 py-1 rounded-full text-label-sm font-semibold">Eco-Friendly</span>
+<span class="bg-secondary-fixed text-secondary px-3 py-1 rounded-full text-label-sm font-semibold">Bestseller</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-grow">
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card 1: Mugs -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="A professional studio product shot of a minimalist white ceramic mug with a clean company logo printed in vibrant cyan. The mug sits on a polished light grey surface with soft, diffused cinematic lighting creating a high-end corporate aesthetic. The background is a slightly out-of-focus modern office setting with neutral tones and plenty of whitespace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhFwZIVb5-XLhwZYl1v0gJ2KfpOxYH1jLuTZhDMDoF25iTxX_z2n2SJlvOsJfogj-oAP--_RtaPZVbKOL7kwR--VJa_-_59PUkPSy20QyMgtBx7AQCM0Bj3p8lpr_z7uWS-mjkYukliQLWL_ZeGux3TA1I7P54weRmWpMmmxKhomGkA39RZhEcOPL8ttNrO1DPQ9jX2YLaIdJZwEbUDpzV5z8Y9mb3OS608XydYpR3GzbRRc4LfOV3rQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Popular</span>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Classic Ceramic Mug</h3>
+<p class="text-label-sm text-outline font-medium">Drinkware • 11oz capacity</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱180.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2: Pens -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="A premium executive metal pen set with matte black finishing and engraved silver branding details. The pens are arranged diagonally on a textured grey background with sharp, professional lighting that highlights the metallic textures and precision craft. Minimalist corporate design aesthetic with high contrast and deep black accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4jtpL-01ymmBlbHNRJP2ia2ZadOsQ-jd4FVCEiAvIbAT1tleaqNKxuJ-BkWTNDrBvJ2E9ApSbxh2QYyoOMfsK1kr55Vl3Cze8REtmeBQRQRcWDgmswiusY2IftIpZgYR3d8B6vC3iVKGQFaaEEYCkeSfL27n1qDMaDMthdENcVgYY5pnJv8Ng6UrNEKQe6CXKVqadP2cw357TA1Z9X8ejVzX7qjrDavWunSqIaEJw8-kNxQDTOYjLUA"/>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Executive Metal Pen</h3>
+<p class="text-label-sm text-outline font-medium">Stationery • Laser Engraved</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱350.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 3: Notebooks -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="A stack of premium A5 hardbound notebooks in deep navy and forest green colors. The notebooks feature debossed logos and a clean elastic closure. High-quality paper texture is visible at the edges. Soft, bright overhead lighting in a minimalist design studio setting, emphasizing a clean and professional look with ample whitespace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAemCgS5jOx6tXcC6ha0purd8teNa9blREfjKDmlUgG6UK-UyocbmvMBM1OCRKIyqvs37oIZz75NnjnjjFuniDaoqfLlXmV9EmfgOeYXhv7i3UwYFhXo319luWdWVWppBGLRp2MqnObXoqGb-QxTc8nCliD_erowFSOrYhS1Ey_as64U3mtpcxPYZkNYjdiBHUCYIP_xReYnqslNp4ocbx4B7_txW4rcgh8Do97Mu96QODc1xkUpoxz7Q"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-white px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Bespoke</span>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Premium A5 Journal</h3>
+<p class="text-label-sm text-outline font-medium">Stationery • Hardbound</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱450.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 4: Tote Bags -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="An eco-friendly canvas tote bag in natural beige color with a large, artistic screen-printed design in magenta and carbon black. The bag is hanging against a clean white wall in a bright, sunlit studio environment. The fabric texture is crisp and detailed, reflecting high-quality production values and a modern, creative aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrhxryDQE7i3ct6yxQeiW02kyHWbUMK98o2ATKAy5WKGqB35CFyEgMLuibRP1N5rYcWz6AH_LsRjhQ7QOnzJHGXCtD40fLTUBs5a4JT7OtLShAz1pbLHlVdJrb3Zqi2bsoOB8sjSpItUDuScZqWt60YCt_zpgFQ9f-G-3kLwAOsW7NiPaGrXvlwbZ3PU8QQzLZRLCWTjBZ07dnL0_uPmxSbVUUNBmJuiofCc_Gnq-rkRwQzNdkgOPQug"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Eco-Conscious</span>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Canvas Tote Bag</h3>
+<p class="text-label-sm text-outline font-medium">Apparel • 100% Cotton</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱220.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 5: Calendars -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="A personalized desktop flip calendar featuring high-resolution photography and clean typography. The calendar stands on a modern wooden desk next to a sleek laptop and a plant. The lighting is warm and inviting, showcasing the premium cardstock quality and precise binding. Professional lifestyle photography style with a focus on organization." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrpuQ60rLAcKjEv1B_k44m2R9iEb0dG6a94bFS9I6YmdU-VO-jfPSmIQEhoeI8w2BP2CqeYrQyO-JOHiKKpyaH2dDG3xHH4INayK_ICWxvDBM7s1kEI8dcWOjp-r6gUljVUILtzql2SELLafrpZItzn9mK223Y_xhwhaeqlxVFlU3l4pHOxlW9zRQnhUMCNvRQgWPZe1AVvS9VqAwhV-KdGaN9jPBYa6BsKMJxioHiLRT8Sd9U4CjRDQ"/>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Desk Flip Calendar</h3>
+<p class="text-label-sm text-outline font-medium">Custom • Premium Cardstock</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱280.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 6: Corporate Kits -->
+<div class="product-card group bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant hover:shadow-lg transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container">
+<img class="product-image w-full h-full object-cover transition-transform duration-500" data-alt="A curated corporate gift box containing a branded bottle, a notebook, and a premium pen, all neatly arranged in a sleek black box with custom foam inserts. The aesthetic is extremely premium and professional, with a focus on dark, sophisticated tones and high-end textures. Soft studio lighting highlights the uniform branding across all items." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ4BBwvrdxpcVVrLlEguBHA_0DQxugjLi8sixQORbix6q9o3rKMvznWcjOc-5DBZrs2E7rqIyLCcXbDSyH64IJ0bhYhgJUt4hPt3UwjcjAg9G6fFTtjaKkEeVmJf2M9UT8OnkJTvOxUC84zIVhj9BNmjm8EnvpTMNtiTdrRjP2HFGtGx5tw0hPhxez6URSbEy6WuTTDH3zVWQyO9j0cIEHsMHH9VESg89vK_iKKwixf-1ToRUfT0-HLQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-outline text-white px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Bulk Offer</span>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Starter Corporate Kit</h3>
+<p class="text-label-sm text-outline font-medium">Gift Sets • Fully Custom</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-primary font-bold text-headline-md">₱1,200.00</span>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">request_quote</span>
+                                    Request Quote
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-white font-label-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-label-md">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-label-md">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-highest dark:bg-inverse-surface mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface font-bold">JSV Prints</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">Your reliable partner in physical brand transformation. Bridging digital precision with physical craft.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Bulk Orders</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">FAQ</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Design Guidelines</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Track Order</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Refund Policy</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim uppercase tracking-wider">Newsletter</h4>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">Get the latest product updates and exclusive bulk offers.</p>
+<div class="flex gap-2">
+<input class="flex-grow rounded-lg border-none bg-surface-container px-4 py-2 text-label-md focus:ring-2 focus:ring-primary" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white p-2 rounded-lg hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="py-8 px-margin-desktop max-w-container-max mx-auto border-t border-outline-variant/30 text-center">
+<p class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant opacity-80">© 2024 JSV Prints Philippines. All rights reserved.</p>
+</div>
+</footer>
+<!-- Floating Quick Quote Trigger -->
+<div class="fixed bottom-8 right-8 z-40">
+<button class="flex items-center gap-2 bg-secondary text-white px-6 py-4 rounded-full shadow-xl hover:scale-105 transition-transform group">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-label-md">Instant Estimate</span>
+</button>
+</div>
+<script>
+        // Micro-interactions and effects
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Search Bar Focus Effect
+        const searchInput = document.querySelector('input[placeholder="Search products..."]');
+        searchInput?.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('ring-2', 'ring-primary/20');
+        });
+        searchInput?.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('ring-2', 'ring-primary/20');
+        });
+    </script>
+</body></html>
